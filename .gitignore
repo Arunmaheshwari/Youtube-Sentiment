@@ -1,0 +1,6 @@
+/venv
+.env
+mlruns/
+mlartifacts/
+dataset.csv
+reddit_preprocessing.csv

@@ -1,0 +1,31 @@
+# MLflow
+mlflow==2.7.0
+
+# AWS & S3 interaction
+boto3
+awscli
+
+# Data handling
+pandas
+numpy
+
+# NLP & Text Preprocessing
+nltk
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Imbalanced datasets
+imbalanced-learn
+
+# Hyperparameter tuning
+optuna
+
+# ML algorithms
+xgboost
+lightgbm
+
+# Optional / Stacking & additional models
+scipy
