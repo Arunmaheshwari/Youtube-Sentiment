@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>YouTube Comment Insights</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 10px;
+      background: linear-gradient(135deg, #1e1e2f, #2b2b3c);
+      color: #f1f1f1;
+      margin: 0;
+      box-sizing: border-box;
+      width: 450px; 
+      height: 750px; /* increased popup height */
+      overflow-y: auto;
+    }
+    h1 {
+      font-size: 24px;
+      color: #00d8ff;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+    .section {
+      margin-bottom: 25px;
+    }
+    .section-title {
+      font-weight: bold;
+      color: #ffcc00;
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+    .metrics-container {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .metric {
+      width: 100%;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      font-size: 18px;
+      color: #fff;
+      background: linear-gradient(135deg, #ff6a00, #ee0979);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .metric-title {
+      font-size: 14px;
+      color: #fff;
+    }
+    .metric-value {
+      font-size: 24px;
+      font-weight: bold;
+      margin-top: 5px;
+    }
+    .filter-buttons {
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 15px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .filter-buttons button {
+      padding: 8px 16px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.2s;
+      font-size: 14px;
+      background: linear-gradient(135deg, #1db954, #1ed760);
+      color: #000;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.3);
+      z-index: 1000;
+    }
+    .filter-buttons button.active {
+      background: linear-gradient(135deg, #ffb347, #ffcc33);
+      color: #000;
+    }
+    .comment-list {
+      list-style: none;
+      padding: 0;
+      max-height: 350px;
+      overflow-y: auto;
+    }
+    .comment-item {
+      margin: 10px 0;
+      padding: 12px;
+      background: linear-gradient(135deg, #2c3e50, #34495e);
+      border-radius: 8px;
+      font-size: 14px;
+    }
+    .comment-sentiment {
+      font-weight: bold;
+      margin-left: 5px;
+    }
+    img {
+      width: 100%;
+      margin-top: 15px;
+      border-radius: 10px;
+    }
+    #loader {
+      display: none;
+      text-align: center;
+      font-size: 16px;
+      color: #00ff99;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h1>YouTube Comment Insights 🎬</h1>
+  <div id="loader">Loading...</div>
+  <div id="output" class="section"></div>
+  <script src="popup.js"></script>
+</body>
+</html>

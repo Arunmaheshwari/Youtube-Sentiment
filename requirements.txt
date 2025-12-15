@@ -1,9 +1,9 @@
 # MLflow
 mlflow==2.7.0
 
-# AWS & S3 interaction
-boto3
-awscli
+# # AWS & S3 interaction
+# boto3
+# awscli
 
 # Data handling
 pandas
@@ -32,3 +32,5 @@ scipy
 
 
 dvc
+flask
+wordcloud
